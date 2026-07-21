@@ -9,3 +9,4 @@
 - Cut plywood to dimensions (36x12 inches for shelves, 36x36 for sides).
 - Sand all pieces with 120 grit sandpaper.
 - Assemble frame with wood glue and screws.
+- Drill holes for adjustable shelf pins (every 2 inches).
